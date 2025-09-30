@@ -16,4 +16,4 @@
         "fields": []
     }
 ]
-print(f'the icd-10 code for concept', {4093008}), "is" "({E03.9}"
+print((f'the icd-10 code for concept', {4093008}), "is" , "icd-10","({E03.9}")
